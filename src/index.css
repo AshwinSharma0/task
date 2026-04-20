@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Syne', sans-serif;
+  background-color: #0a0a0f;
+  color: #e8e6f0;
+  min-height: 100vh;
+}
+
+:root {
+  --bg: #0a0a0f;
+  --surface: #12121a;
+  --surface2: #1a1a26;
+  --border: rgba(150, 120, 255, 0.18);
+  --accent: #7c5cff;
+  --accent2: #b08aff;
+  --text: #e8e6f0;
+  --muted: #8884a8;
+  --success: #3ddc84;
+  --error: #ff5c8a;
+  --mono: 'Space Mono', monospace;
+}
+
+textarea:focus, input:focus, select:focus { outline: none; }
